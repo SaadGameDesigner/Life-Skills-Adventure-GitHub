@@ -1,0 +1,6 @@
+{
+  "grocery_store":{"level":"grocery","name":"Grocery Store","total":13,"unit":"items"},
+  "restaurant":{"level":"restaurant","name":"Restaurant","total":8,"unit":"food_items"},
+  "family_house":{"level":"house","name":"Family House","total":4,"unit":"tasks"},
+  "bus_station":{"level":"bus_station","name":"Bus Station","total":10,"unit":"activities"}
+}

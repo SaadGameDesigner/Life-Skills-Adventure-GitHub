@@ -1,0 +1,36 @@
+dialog.adventure, .adventure-tools, .save-note {
+  box-sizing:border-box; font: 1rem 'Varela Round', sans-serif; color:#54351e;
+  background:#fff8df; border:3px solid #ce9850; border-radius:22px;
+  box-shadow:0 4px 0 #845632,0 8px 24px #52321938;
+}
+dialog.adventure { width:min(490px,94vw); max-height:90dvh; padding:clamp(16px,3vh,28px); text-align:center; overflow:auto; }
+dialog.adventure::backdrop { background:#33251699; }
+.adventure h2 {font:1.8rem 'Lilita One',sans-serif; margin:.3em 0;}
+.adventure p {margin:.65em 0;line-height:1.35;}
+.adventure img {height:76px;width:auto;object-fit:contain;}
+.adventure img.star {height:38px;}
+.adventure label {display:block;text-align:left;font-weight:bold;margin:.75em 0 .25em;}
+.adventure input,.adventure select {width:100%;font:inherit;padding:.6em;border:2px solid #c69a61;border-radius:12px;background:white;color:#432b1c;user-select:text;}
+.adventure button,.adventure-tools button,.save-note button {
+  font:inherit;font-weight:bold;cursor:pointer;border:2px solid #37704d;border-radius:20px;
+  background:#e3f3c5;color:#294732;padding:.42em .9em;margin:4px 3px;box-shadow:0 2px 0 #78936b;
+}
+.adventure button:hover,.adventure-tools button:hover,.save-note button:hover {background:#c9ebac;}
+.adventure button:disabled {opacity:.55;cursor:wait;}
+.adventure :focus-visible,.adventure-tools :focus-visible {outline:3px solid #156e9a;outline-offset:2px;}
+.adventure [role=status] {color:#764020;min-height:1.2em;}
+.adventure-tools {position:fixed;bottom:8px;left:50%;transform:translateX(-50%);z-index:2;padding:3px 10px;display:flex;align-items:center;gap:5px;font-size:clamp(12px,1.18vw,17px);max-width:94vw;white-space:nowrap;}
+.adventure-tools strong {max-width:20ch;overflow:hidden;text-overflow:ellipsis;}
+.adventure-tools[hidden]{display:none}
+.save-note {position:fixed;right:12px;top:10px;z-index:2;padding:7px 13px;font-size:.95rem;}
+.history-list {max-height:50dvh;overflow:auto;text-align:left;list-style:none;padding:0;}
+.history-list li {padding:10px 5px;border-bottom:1px solid #e5c895;}
+.history-list small {display:block;margin-top:3px;}
+
+/* The short map places the bus nameplate at the lower right. */
+@media (max-width: 900px) and (max-height: 560px) {
+  .adventure-tools {left:19%;bottom:4px;transform:none;width:44%;padding:3px 5px;gap:2px;flex-wrap:wrap;justify-content:center;font-size:12px;}
+  .adventure-tools strong {max-width:12ch;}
+  .adventure-tools span {white-space:normal;text-align:center;}
+  .adventure-tools button {margin:1px 2px;padding:3px 6px;}
+}
