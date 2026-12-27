@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+vendor/phaser/phaser.min.js -text
+dist/bundle.js text eol=lf
+*.png binary
+*.ttf binary
+*.mp3 binary
+*.wav binary
